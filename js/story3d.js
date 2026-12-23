@@ -340,5 +340,4 @@
     r.render(sc, cam);
   }
   requestAnimationFrame(frame);
-  window.__story = { set: v => { pT = p = v; } };   // test için
 })();
